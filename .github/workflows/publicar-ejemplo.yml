@@ -1,0 +1,43 @@
+# Publica el sitio de ejemplo (Café Orquídea, carpeta ejemplo/) en GitHub Pages:
+# https://nilosalvador.github.io/diseno-web-ijam/
+# Es el mismo flujo de ejemplo/.github/workflows/deploy.yml, con una diferencia: aquí el proyecto
+# de Astro está dentro de la carpeta ejemplo/, así que la acción recibe «path: ./ejemplo».
+# En tu repositorio el proyecto está en la raíz y usas deploy.yml tal como viene en la guía de la semana 8.
+name: Publicar el ejemplo en GitHub Pages
+
+on:
+  push:
+    branches: [ main ]
+    paths: [ 'ejemplo/**', '.github/workflows/publicar-ejemplo.yml' ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout your repository using git
+        uses: actions/checkout@v7
+      - name: Install, build, and upload your site
+        uses: withastro/action@v6
+        with:
+          path: ./ejemplo
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
