@@ -1,0 +1,38 @@
+---
+// Solo para el vídeo de la lección 7.1 (etiqueta video-7-1-lleno, fuera de la rama del curso): una recreación
+// simple y genérica de la página que abre wa.me, con el enlace completo y el mensaje que llega. No copia el
+// logo ni el diseño de WhatsApp.
+const enlace = 'api.whatsapp.com/send/?phone=51942123456&text=Hola%2C+Caf%C3%A9+Orqu%C3%ADdea.+Soy+Ana.%0AQuiero+pedir+para+recoger+para+las+10%3A30.%0A2+caf%C3%A9s+pasados+%26+1+tamal&type=phone_number&app_absent=0';
+const mensaje = 'Hola, Café Orquídea. Soy Ana.\nQuiero pedir para recoger para las 10:30.\n2 cafés pasados & 1 tamal';
+---
+<html lang="es">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Chatea en WhatsApp</title>
+		<style>
+			body { margin: 0; font-family: system-ui, 'Segoe UI', sans-serif; background: #eef0f2; color: #1f2933; }
+			main { max-width: 760px; margin: 56px auto; padding: 0 24px; }
+			h1 { font-size: 30px; font-weight: 600; margin: 0 0 28px; text-align: center; }
+			.tarjeta { background: #fff; border-radius: 20px; padding: 28px 32px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08); margin-bottom: 22px; }
+			.rotulo { font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: #52606d; margin: 0 0 12px; }
+			.mensaje { white-space: pre-line; font-size: 22px; line-height: 1.55; margin: 0; }
+			.enlace { font-family: Consolas, 'Courier New', monospace; font-size: 16px; line-height: 1.6; word-break: break-all; margin: 0; color: #334e68; }
+			.boton { display: block; width: max-content; margin: 30px auto 0; padding: 14px 34px; border-radius: 999px; background: #3e4c59; color: #fff; font-weight: 600; font-size: 18px; }
+		</style>
+	</head>
+	<body>
+		<main>
+			<h1>Chatea en WhatsApp con el +51 942 123 456</h1>
+			<section class="tarjeta">
+				<p class="rotulo">El mensaje que llega</p>
+				<p class="mensaje">{mensaje}</p>
+			</section>
+			<section class="tarjeta">
+				<p class="rotulo">El enlace completo</p>
+				<p class="enlace">{enlace}</p>
+			</section>
+			<span class="boton">Continuar al chat</span>
+		</main>
+	</body>
+</html>
