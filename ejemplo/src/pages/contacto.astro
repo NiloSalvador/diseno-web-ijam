@@ -108,3 +108,28 @@ const preguntas = [
 		</section>
 	</main>
 </Layout>
+
+<script>
+	// El formulario de «Arma tu mensaje». En esta página hay uno solo, así que basta con buscar <form>.
+	const formulario = document.querySelector('form');
+
+	// Al pulsar «Enviar por WhatsApp», el navegador revisa primero los campos con required. Si
+	// alguno está vacío, lo marca y no sigue. Si todo está lleno, avisa con el evento submit.
+	formulario.addEventListener('submit', (evento) => {
+		// Sin esta línea, el navegador mandaría el formulario y volvería a cargar la página.
+		evento.preventDefault();
+
+		// Lo que escribió la persona, buscado por el name de cada campo.
+		const datos = new FormData(formulario);
+		const texto = [
+			`Hola, Café Orquídea. Soy ${datos.get('nombre')}.`,
+			`${datos.get('motivo')} para las ${datos.get('hora')}.`,
+			datos.get('mensaje'),
+		].join('\n');
+
+		// encodeURIComponent cambia los espacios, las tildes, los saltos de línea, el & y el # por
+		// códigos que viajan seguros dentro de un enlace. Sin él, el mensaje llega cortado.
+		const enlace = `https://wa.me/51942123456?text=${encodeURIComponent(texto)}`;
+		window.open(enlace, '_blank');
+	});
+</script>
