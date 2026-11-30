@@ -6,9 +6,9 @@ un negocio **ficticio** de Rioja; sus datos son inventados.
 **Sitio publicado:** https://nilosalvador.github.io/diseno-web-ijam/
 
 En tu repositorio, esa línea lleva la dirección de tu sitio en GitHub Pages, la que sale en Settings, Pages, al
-terminar la primera publicación. El ejemplo del curso vive en la carpeta `ejemplo` y no se publica, porque GitHub
-solo ejecuta el flujo de `.github/workflows` que está en la raíz del repositorio; en tu proyecto, que está en la
-raíz, sí se ejecuta.
+terminar la primera publicación. El ejemplo del curso vive en la carpeta `ejemplo`, así que su `deploy.yml` no se
+ejecuta: GitHub solo ejecuta los flujos de `.github/workflows` que están en la raíz del repositorio. Por eso este
+repositorio lo publica con un flujo propio en la raíz. En tu proyecto, que está en la raíz, se ejecuta el tuyo.
 
 Cada semana tiene su etiqueta (`semana-1`, `semana-2`…) con el sitio tal como debe quedar al terminarla. Para ver una
 semana en GitHub, elige la etiqueta en el selector de ramas y etiquetas.
