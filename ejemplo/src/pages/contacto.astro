@@ -129,7 +129,7 @@ const preguntas = [
 
 		// encodeURIComponent cambia los espacios, las tildes, los saltos de línea, el & y el # por
 		// códigos que viajan seguros dentro de un enlace. Sin él, el mensaje llega cortado.
-		const enlace = `https://wa.me/51942123456?text=${encodeURIComponent(texto)}`;
+		const enlace = `https://wa.me/51942123456?text=${texto}`;
 		window.open(enlace, '_blank');
 	});
 </script>
