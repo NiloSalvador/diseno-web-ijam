@@ -1,9 +1,9 @@
 {
   "lighthouseVersion": "12.8.2",
-  "requestedUrl": "http://127.0.0.1:4340/",
-  "mainDocumentUrl": "http://127.0.0.1:4340/",
-  "finalDisplayedUrl": "http://127.0.0.1:4340/",
-  "finalUrl": "http://127.0.0.1:4340/",
+  "requestedUrl": "http://localhost:4321/",
+  "mainDocumentUrl": "http://localhost:4321/",
+  "finalDisplayedUrl": "http://localhost:4321/",
+  "finalUrl": "http://localhost:4321/",
   "fetchTime": "2026-11-05T16:37:08.361Z",
   "gatherMode": "navigation",
   "runWarnings": [],
@@ -1008,6 +1008,40 @@
             "mimeType": "image/svg+xml",
             "resourceType": "Other",
             "priority": "High",
+            "experimentalFromMainFrame": true,
+            "entity": "127.0.0.1"
+          },
+          {
+            "url": "http://localhost:4321/@vite/client",
+            "sessionTargetType": "page",
+            "protocol": "http/1.1",
+            "rendererStartTime": 0,
+            "networkRequestTime": 3.746999979019165,
+            "networkEndTime": 9.703999936580658,
+            "finished": true,
+            "transferSize": 2706,
+            "resourceSize": 7701,
+            "statusCode": 200,
+            "mimeType": "text/html",
+            "resourceType": "Script",
+            "priority": "VeryHigh",
+            "experimentalFromMainFrame": true,
+            "entity": "127.0.0.1"
+          },
+          {
+            "url": "http://localhost:4321/node_modules/astro/dist/runtime/client/dev-toolbar/entrypoint.js",
+            "sessionTargetType": "page",
+            "protocol": "http/1.1",
+            "rendererStartTime": 0,
+            "networkRequestTime": 3.746999979019165,
+            "networkEndTime": 9.703999936580658,
+            "finished": true,
+            "transferSize": 2706,
+            "resourceSize": 7701,
+            "statusCode": 200,
+            "mimeType": "text/html",
+            "resourceType": "Script",
+            "priority": "VeryHigh",
             "experimentalFromMainFrame": true,
             "entity": "127.0.0.1"
           }
@@ -5246,7 +5280,7 @@
         }
       ],
       "id": "performance",
-      "score": 0.96
+      "score": 0.72
     },
     "accessibility": {
       "title": "Accessibility",
