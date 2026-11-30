@@ -12,7 +12,6 @@ export default defineConfig({
   site: 'https://nilosalvador.github.io',
   // La carpeta del sitio dentro de esa dirección: una barra y el nombre del repositorio, igual que en
   // GitHub. El sitio queda en https://nilosalvador.github.io/diseno-web-ijam/
-  base: '/diseno-web-ijam',
 
   vite: {
     plugins: [tailwindcss()]
