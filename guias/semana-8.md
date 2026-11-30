@@ -513,8 +513,9 @@ Este es el guion sugerido, con el tiempo de cada parte.
 4. **Cambia algo en vivo** (1 minuto y medio). Por ejemplo, el color del botón principal. Di en qué archivo lo
    cambias, guarda, haz commit y **Sync Changes**, abre la pestaña **Actions** y, cuando salga el visto verde,
    recarga tu sitio publicado con **Ctrl + F5** y muestra el cambio. Mientras la Action trabaja, explica qué hace tu
-   `deploy.yml`. Café Orquídea cambiaría `--color-orquidea` en el `@theme` de `src/styles/global.css`, y con él
-   cambian todos sus botones a la vez.
+   `deploy.yml`. En la Lección 8.2, Café Orquídea cambia su botón «Pide por WhatsApp» de `bg-orquidea` a `bg-selva`
+   en la línea 25 de `src/pages/index.astro`. Si quieres que cambien todos los botones a la vez, cambia el color en
+   el `@theme` de `src/styles/global.css`.
 5. **Cierra con qué aprendiste y qué mejorarías** (unos 20 segundos).
 
 Ensaya una vez sin grabar, con el cronómetro del celular. Si pasas de 5 minutos, acorta lo que dices en el punto 3,
