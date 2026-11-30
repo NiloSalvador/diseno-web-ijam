@@ -11,6 +11,8 @@ export default defineConfig({
   // Con ella Astro escribe las direcciones completas del mapa del sitio y de Open Graph.
   // La «base», el nombre del repositorio, se agrega en la semana 8, al publicar.
   site: 'https://nilosalvador.github.io',
+  // Solo para las capturas del vídeo: el sitio compilado dentro de su carpeta, como lo sirve GitHub Pages.
+  outDir: './dist/diseno-web-ijam',
 
   vite: {
     plugins: [tailwindcss()]
