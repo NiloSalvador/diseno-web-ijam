@@ -12,15 +12,15 @@ servicios en un archivo de datos y la página arma sola una tarjeta por cada uno
 - Tu catálogo en `src/data/`, con cuatro elementos o más, convertido en tarjetas con `.map()`.
 - El sitio igual que en la semana 4 por fuera, pero mucho más fácil de cambiar por dentro.
 
-> **Plazo.** Todas las tareas y cuestionarios del curso cierran el **domingo 29 de noviembre a las 23:59**. Para
-> llegar sin apuro, termina las semanas 4 y 5 hasta el domingo 15 de noviembre. En el aula tienes dos vídeos. La
+> **Plazo.** Todas las tareas y cuestionarios del curso cierran el **domingo 13 de diciembre a las 23:59**. Si
+> vas atrasado, termina las semanas 4 y 5 cuanto antes. En el aula tienes dos vídeos. La
 > **Lección 5.1, Molde de página y componentes** acompaña los pasos 2 al 7 y la **Lección 5.2, El catálogo desde un
 > archivo de datos**, los pasos 8 al 12. Las dudas van por Google Chat.
 
 ## Cómo terminar el curso
 
-- **Ritmo.** Semanas 4 y 5 hasta el domingo 15 de noviembre, 6 y 7 hasta el domingo 22, y la 8 con la sustentación
-  hasta el domingo 29 de noviembre a las 23:59, cuando cierra todo.
+- **Ritmo.** Semanas 4 a 6 cuanto antes, la 7 hasta el domingo 6 de diciembre y la 8 con la sustentación
+  hasta el domingo 13 de diciembre a las 23:59, cuando cierra todo.
 - **Una sola entrega que crece.** Todas las tareas llevan el mismo enlace, el de tu repositorio, y el revisor de cada
   semana comprueba también lo de las anteriores.
 - **Si vas atrasado, la ruta corta.** No empieces otro proyecto. En tu mismo repositorio actualiza el revisor (paso 1)
@@ -634,7 +634,7 @@ aquí aparece.
 ## Entrega
 
 En el aula, en la tarea **Semana 5**, pega el enlace de tu repositorio, el mismo de las semanas anteriores, y responde
-el cuestionario de la semana. Ritmo sugerido hasta el domingo 15 de noviembre. Todo cierra el domingo 29 de noviembre
+el cuestionario de la semana. Ponte al día cuanto antes. Todo cierra el domingo 13 de diciembre
 a las 23:59.
 
 ## Si algo falla

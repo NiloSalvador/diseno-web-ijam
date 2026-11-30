@@ -15,13 +15,13 @@ Al terminar tendrás
 - Tu sustentación de 3 a 5 minutos grabada y entregada en la tarea.
 
 > **Plazo.** Esta es la última semana del curso. La semana 8, con la sustentación, y todas las tareas y cuestionarios
-> cierran el **domingo 29 de noviembre a las 23:59**. En el aula tienes dos vídeos. La **Lección 8.1, Tu sitio en
+> cierran el **domingo 13 de diciembre a las 23:59**. En el aula tienes dos vídeos. La **Lección 8.1, Tu sitio en
 > internet con GitHub Pages** acompaña los pasos 2 al 8 y la **Lección 8.2, La revisión final y tu sustentación**, los
 > pasos 9 al 12. Las dudas van por Google Chat.
 
 ## Cómo terminar el curso
 
-- **Ritmo.** Si terminaste las semanas 6 y 7, te queda la 8 con la sustentación hasta el domingo 29 de noviembre a las
+- **Ritmo.** Si terminaste las semanas 6 y 7, te queda la 8 con la sustentación hasta el domingo 13 de diciembre a las
   23:59, cuando cierra todo. No la dejes para el último día, porque la primera publicación y el vídeo toman su tiempo.
 - **Una sola entrega que crece.** Todas las tareas llevan el mismo enlace, el de tu repositorio, y el revisor de la
   semana 8 comprueba también lo de las siete anteriores.
@@ -583,7 +583,7 @@ En el aula, en la tarea **Semana 8, tu sitio publicado y tu sustentación**, ent
 - El enlace de tu sitio publicado, el de tu `README.md`.
 - Tu vídeo de sustentación, o su enlace de Google Drive si pesa más de 50 MB.
 
-Responde también el cuestionario de la semana 8. Todo cierra el **domingo 29 de noviembre a las 23:59**, el cierre de
+Responde también el cuestionario de la semana 8. Todo cierra el **domingo 13 de diciembre a las 23:59**, el cierre de
 todo el curso.
 
 ## Si algo falla

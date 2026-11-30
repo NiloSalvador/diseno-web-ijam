@@ -12,8 +12,8 @@ celular, que es donde la mayoría de tus clientes lo va a abrir. Al terminar ten
 
 Esta semana es la **evaluación intermedia** del curso.
 
-> **Plazo.** Todas las tareas y cuestionarios del curso cierran el **domingo 29 de noviembre a las 23:59**. Para
-> llegar sin apuro, termina las semanas 4 y 5 hasta el domingo 15 de noviembre. En el aula tienes dos vídeos. La
+> **Plazo.** Todas las tareas y cuestionarios del curso cierran el **domingo 13 de diciembre a las 23:59**. Si
+> vas atrasado, termina las semanas 4 y 5 cuanto antes. En el aula tienes dos vídeos. La
 > **Lección 4.1, Flexbox y Grid para acomodar tu página** acompaña los pasos 2 al 4 y la **Lección 4.2, Primero el
 > celular con sm:, md: y lg:**, los pasos 5 al 9. Las dudas van por Google Chat.
 
@@ -22,9 +22,9 @@ Esta semana es la **evaluación intermedia** del curso.
 | Semanas | Termínalas hasta el |
 | :-- | :-- |
 | 1 a 3, si te falta alguna | Cuanto antes, para seguir con la 4 |
-| 4 y 5 | Domingo 15 de noviembre |
-| 6 y 7 | Domingo 22 de noviembre |
-| 8 y la sustentación | Domingo 29 de noviembre, 23:59 (cierre de todo) |
+| 4 a 6 | Cuanto antes |
+| 7 | Domingo 6 de diciembre |
+| 8 y la sustentación | Domingo 13 de diciembre, 23:59 (cierre de todo) |
 
 - **Una sola entrega que crece.** Todas las tareas llevan el mismo enlace, el de tu repositorio. El revisor de cada
   semana comprueba también lo de las semanas anteriores.
@@ -341,8 +341,8 @@ imágenes.
 
 En el aula, en la tarea **Semana 4**, pega el enlace de tu repositorio, el mismo de las semanas anteriores. Esta semana
 es la evaluación intermedia. Además del revisor, el docente mira en tus capturas que el contenido sea el real de tu
-negocio, que los colores y las letras sean coherentes y que se vea bien en el celular. Ritmo sugerido hasta el domingo
-15 de noviembre; cierre de todo el domingo 29 de noviembre a las 23:59.
+negocio, que los colores y las letras sean coherentes y que se vea bien en el celular. Ponte al día cuanto
+antes; cierre de todo el domingo 13 de diciembre a las 23:59.
 
 ## Si algo falla
 

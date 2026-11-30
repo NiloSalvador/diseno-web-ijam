@@ -12,15 +12,15 @@ Al terminar tendrás
 - El mapa del sitio que Astro genera al compilar, para que Google encuentre todas tus páginas.
 - Un informe de Lighthouse con 90 o más en Rendimiento, Accesibilidad, Prácticas recomendadas y SEO.
 
-> **Plazo.** Todas las tareas y cuestionarios del curso cierran el **domingo 29 de noviembre a las 23:59**. Para
-> llegar sin apuro, termina las semanas 6 y 7 hasta el domingo 22 de noviembre. En el aula tienes dos vídeos. La
+> **Plazo.** Todas las tareas y cuestionarios del curso cierran el **domingo 13 de diciembre a las 23:59**. Para
+> llegar sin apuro, termina la semana 7 hasta el domingo 6 de diciembre. En el aula tienes dos vídeos. La
 > **Lección 7.1, El formulario que arma el mensaje de WhatsApp** acompaña los pasos 2 al 5 y la **Lección 7.2, Que
 > Google y las redes entiendan tu sitio**, los pasos 6 al 10. Las dudas van por Google Chat.
 
 ## Cómo terminar el curso
 
-- **Ritmo.** Semanas 6 y 7 hasta el domingo 22 de noviembre, y la 8 con la sustentación hasta el domingo 29 de
-  noviembre a las 23:59, cuando cierra todo. Si todavía te faltan semanas anteriores, ponte al día con la ruta corta.
+- **Ritmo.** La 7 hasta el domingo 6 de diciembre y la 8 con la sustentación hasta el domingo 13 de
+  diciembre a las 23:59, cuando cierra todo. Si todavía te faltan semanas anteriores, ponte al día con la ruta corta.
 - **Una sola entrega que crece.** Todas las tareas llevan el mismo enlace, el de tu repositorio, y el revisor de cada
   semana comprueba también lo de las anteriores.
 - **Si vas atrasado, la ruta corta.** No empieces otro proyecto. En tu mismo repositorio actualiza el revisor (paso 1)
@@ -488,7 +488,7 @@ informe y, en `src/pages/contacto.astro`, el formulario y su `<script>`.
 ## Entrega
 
 En el aula, en la tarea **Semana 7**, pega el enlace de tu repositorio, el mismo de las semanas anteriores, y responde
-el cuestionario de la semana. Ritmo sugerido hasta el domingo 22 de noviembre. Todo cierra el domingo 29 de noviembre
+el cuestionario de la semana. Ritmo sugerido hasta el domingo 6 de diciembre. Todo cierra el domingo 13 de diciembre
 a las 23:59.
 
 ## Si algo falla
