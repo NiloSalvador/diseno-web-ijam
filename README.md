@@ -11,7 +11,7 @@ JavaScript, usando Astro.
 
 ## Calendario
 
-Todas las tareas y cuestionarios, de la semana 1 a la 8, cierran el **domingo 13 de diciembre a las 23:59**, el
+Todas las tareas y cuestionarios, de la semana 1 a la 8, cierran el **domingo 20 de diciembre a las 23:59**, el
 cierre único de todo el curso. Las ocho guías ya están publicadas y quedan abiertas hasta esa hora. Para llegar sin
 apuro, sigue este ritmo.
 
@@ -23,8 +23,8 @@ apuro, sigue este ritmo.
 | 4 | Maquetación para celular y computadora (evaluación intermedia) | Cuanto antes, si te falta | [Semana 4](guias/semana-4.md) |
 | 5 | Componentes, molde de página y datos | Cuanto antes, si te falta | [Semana 5](guias/semana-5.md) |
 | 6 | El menú del celular y un componente interactivo | Cuanto antes, si te falta | [Semana 6](guias/semana-6.md) |
-| 7 | El formulario de WhatsApp y tu sitio listo para Google | Domingo 6 de diciembre | [Semana 7](guias/semana-7.md) |
-| 8 | Tu sitio publicado en GitHub Pages y tu sustentación (evaluación final) | Domingo 13 de diciembre, 23:59, cierre del curso | [Semana 8](guias/semana-8.md) |
+| 7 | El formulario de WhatsApp y tu sitio listo para Google | Domingo 13 de diciembre | [Semana 7](guias/semana-7.md) |
+| 8 | Tu sitio publicado en GitHub Pages y tu sustentación (evaluación final) | Domingo 20 de diciembre, 23:59, cierre del curso | [Semana 8](guias/semana-8.md) |
 
 **Si vas atrasado**, sigue las guías en orden sobre tu mismo sitio. El revisor de cada semana comprueba también lo de
 las anteriores, así que `npm run revisar -- 8` te muestra todo lo que te falta hasta el final del curso.

@@ -12,7 +12,7 @@ tendrás
 
 Todavía sin columnas ni diseño para el celular, porque eso llega la semana 4.
 
-> **Plazo.** Del jueves 15 al miércoles 21 de octubre a las 23:59. En el aula tienes dos vídeos. La lección 3.1
+> **Plazo.** Todas las tareas y cuestionarios del curso cierran el **domingo 20 de diciembre a las 23:59**. En el aula tienes dos vídeos. La lección 3.1
 > acompaña los pasos 1 al 4 y la 3.2, los pasos 5 al 9. Las dudas van por Google Chat.
 
 ## Antes de empezar
@@ -313,7 +313,7 @@ Lee cada línea que dice **Falta** y lo que tiene debajo. Corrige, guarda y vuel
 
 ## Entrega
 
-En el aula, en la tarea **Semana 3**, pega el enlace de tu repositorio. Plazo hasta el miércoles 21 de octubre a las
+En el aula, en la tarea **Semana 3**, pega el enlace de tu repositorio. Plazo hasta el domingo 20 de diciembre a las
 23:59. Además del revisor, el docente mira que los colores y las fuentes sean los de tu brief y que todo se lea bien.
 
 ## Si algo falla

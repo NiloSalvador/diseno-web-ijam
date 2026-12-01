@@ -9,7 +9,7 @@ Esta semana tu sitio pasa de una página a cuatro, con el contenido real del neg
 - Fotos del negocio que Astro optimiza solo, cada una con un texto que dice qué muestra.
 - Una tabla de precios u horarios y el mapa del negocio.
 
-> **Plazo.** Del jueves 8 al miércoles 14 de octubre a las 23:59. En el aula tienes dos vídeos: la lección 2.1
+> **Plazo.** Todas las tareas y cuestionarios del curso cierran el **domingo 20 de diciembre a las 23:59**. En el aula tienes dos vídeos: la lección 2.1
 > acompaña los pasos 1 al 4 y la 2.2, los pasos 5 al 9. Las dudas van por Google Chat.
 
 ## Antes de empezar
@@ -230,7 +230,7 @@ Lee cada línea que dice **Falta** y lo que tiene debajo. Corrige, guarda y vuel
 
 ## Entrega
 
-En el aula, en la tarea **Semana 2**, pega el enlace de tu repositorio. Plazo hasta el miércoles 14 de octubre a las
+En el aula, en la tarea **Semana 2**, pega el enlace de tu repositorio. Plazo hasta el domingo 20 de diciembre a las
 23:59. Además del revisor, el docente mira que el contenido sea el del negocio real.
 
 ## Si algo falla

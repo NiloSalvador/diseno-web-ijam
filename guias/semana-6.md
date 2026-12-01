@@ -12,14 +12,14 @@ hace con preguntas frecuentes que se abren al pulsarlas. Al terminar tendrás
   oscuro.
 - Todo el JavaScript dentro de un `<script>` y ningún evento escrito en el HTML, como `onclick`.
 
-> **Plazo.** Todas las tareas y cuestionarios del curso cierran el **domingo 13 de diciembre a las 23:59**. Para
-> llegar sin apuro, termina la semana 6 cuanto antes y la 7 hasta el domingo 6 de diciembre. En el aula tienes dos vídeos. La
+> **Plazo.** Todas las tareas y cuestionarios del curso cierran el **domingo 20 de diciembre a las 23:59**. Para
+> llegar sin apuro, termina la semana 6 cuanto antes y la 7 hasta el domingo 13 de diciembre. En el aula tienes dos vídeos. La
 > **Lección 6.1, El menú del celular con JavaScript** acompaña los pasos 2 al 6 y la **Lección 6.2, Preguntas
 > frecuentes con details y summary**, los pasos 7 al 9. Las dudas van por Google Chat.
 
 ## Cómo terminar el curso
 
-- **Ritmo.** La 6 cuanto antes, la 7 hasta el domingo 6 de diciembre y la 8 con la sustentación hasta el domingo 13 de
+- **Ritmo.** La 6 cuanto antes, la 7 hasta el domingo 13 de diciembre y la 8 con la sustentación hasta el domingo 20 de
   diciembre a las 23:59, cuando cierra todo. Si todavía te faltan la 4 o la 5, ponte al día con la ruta corta.
 - **Una sola entrega que crece.** Todas las tareas llevan el mismo enlace, el de tu repositorio, y el revisor de cada
   semana comprueba también lo de las anteriores.
@@ -526,7 +526,7 @@ ves el `<script>` del menú al final.
 ## Entrega
 
 En el aula, en la tarea **Semana 6**, pega el enlace de tu repositorio, el mismo de las semanas anteriores, y responde
-el cuestionario de la semana. Ponte al día cuanto antes. Todo cierra el domingo 13 de diciembre
+el cuestionario de la semana. Ponte al día cuanto antes. Todo cierra el domingo 20 de diciembre
 a las 23:59.
 
 ## Si algo falla
